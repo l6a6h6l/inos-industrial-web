@@ -1,0 +1,4 @@
+# Documentos fuente (contienen datos personales de referencias)
+*.pdf
+.DS_Store
+Thumbs.db
