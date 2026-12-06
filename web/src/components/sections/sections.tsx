@@ -333,7 +333,7 @@ export const Profile = () => (
     <Container className='grid items-center gap-12 lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)] lg:gap-20'>
       <Reveal className={cn(card, 'mx-auto w-full max-w-sm overflow-hidden')}>
         <div className='flex justify-center bg-gradient-to-b from-(--color-n3-accent-soft) to-white pt-8'>
-          <img src='/img/carlos.png' alt='Ing. Carlos Veloz Muñoz' width={346} height={474} className='h-auto w-[78%]' />
+          <img src={`${import.meta.env.BASE_URL}img/carlos.png`} alt='Ing. Carlos Veloz Muñoz' width={346} height={474} className='h-auto w-[78%]' />
         </div>
         <div className='border-t border-(--color-n3-line) px-7 py-5'>
           <p className='font-(family-name:--font-n3-head) text-[17px] font-bold text-(--color-n3-ink)'>Ing. Carlos Veloz Muñoz</p>

@@ -12,13 +12,19 @@ Borrador de sitio web de una página para **INOS Industrial** (consultoría en i
 - **Contacto**: formulario (abre el correo con el mensaje armado), WhatsApp y LinkedIn
 
 ## Tecnología
-HTML + CSS + JavaScript puro, sin dependencias ni build. Responsive.
+El sitio publicado está en `web/`: Vite + React + TypeScript + Tailwind CSS v4 (estructura shadcn).
+Los archivos `index.html`, `css/` y `js/` de la raíz son la versión estática anterior y ya no se publican.
 
 ## Ver en local
-Abrir `index.html` en el navegador.
+```bash
+cd web
+npm install
+npm run dev
+```
 
 ## Publicar con GitHub Pages
-Settings → Pages → Source: `Deploy from a branch` → `main` / `(root)`.
+Cada push a `main` compila `web/` y lo publica con la GitHub Action `.github/workflows/deploy.yml`.
+En Settings → Pages, Source debe estar en `GitHub Actions`.
 
 ## Pendientes sugeridos
 - Dominio propio (ej. `inosindustrial.com`)
