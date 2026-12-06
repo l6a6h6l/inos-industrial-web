@@ -9,11 +9,11 @@ export default function App() {
   return (
     <MotionConfig reducedMotion='user'>
       <CoreHero>
+        <Profile />
         <About />
         <Services />
         <Plans onSelect={setServicio} />
         <Method />
-        <Profile />
         <Contact servicio={servicio} setServicio={setServicio} />
       </CoreHero>
       <Footer />
