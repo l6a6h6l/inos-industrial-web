@@ -655,10 +655,10 @@ const COPY = {
 }
 
 const NAV_LINKS = [
+  { label: 'Perfil', href: '#perfil' },
   { label: 'Servicios', href: '#servicios' },
   { label: 'Paquetes', href: '#paquetes' },
-  { label: 'Metodología', href: '#metodologia' },
-  { label: 'Perfil', href: '#perfil' }
+  { label: 'Metodología', href: '#metodologia' }
 ]
 
 const METRICS = [
